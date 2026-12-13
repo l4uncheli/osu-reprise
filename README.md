@@ -2,7 +2,7 @@
   <img src="osu.Game.Rulesets.Reprise/Resources/reprise-icon.svg" width="96" alt="reprise">
 </p>
 
-<h1 align="center">reprise</h1>
+<h1 align="center">Reprise</h1>
 
 <p align="center">
   a custom osu!lazer ruleset for practising beatmap sections.
