@@ -6,3 +6,5 @@ obj/
 *.bak
 *.dll
 *.pdb
+
+/.backup/
